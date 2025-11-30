@@ -1,0 +1,50 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 20px;
+   background-color: rgb(247, 243, 233)
+}
+
+h1{
+    text-align: center;
+    color: black;
+}
+
+/*table layout*/
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+/*table structure*/
+th,td{
+    border: 2px solid#212020;
+    padding: 10px;
+    text-align: left;
+}
+
+/*header styling*/
+th{
+    background-color: #925c94;
+    color: white;
+    font-weight: bold;
+}
+/*Website link styling*/
+a{
+    color: #925c94;
+    text-decoration: none;
+    font-weight: bold;
+}
+a:hover{
+    text-decoration: underline;
+    color: #6b3f6a;
+
+}
+
+/*footer styling*/
+footer{
+    margin-top: 30px;
+    text-align: center;
+    color: #6b3f6a;
+    font-size: 15px;
+}
